@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* The Central Suites - global styles (Tailwind CSS v4) */
+/* Custom theme tokens for the premium hotel brand. */
+
+@theme {
+  --color-brand-50: #f7f5f1;
+  --color-brand-100: #ece8de;
+  --color-brand-200: #d9d0bc;
+  --color-brand-300: #bfb092;
+  --color-brand-400: #a58f6b;
+  --color-brand-500: #937853;
+  --color-brand-600: #7d6346;
+  --color-brand-700: #66503c;
+  --color-brand-800: #554335;
+  --color-brand-900: #493a31;
+  --color-brand-950: #271f1a;
+
+  --font-serif: "Georgia", "Times New Roman", serif;
+  --font-sans: "Segoe UI", "Helvetica Neue", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
